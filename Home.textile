@@ -8,5 +8,18 @@ HR and Data expertise from 3K+ organizational hires and 30K+ job seeker intervie
 * Matching role & organizational needs for seekers.
 * Eliminates the need to constantly “apply” to jobs
 
+On execution of the project, the home page is loaded with the option for login and registration.
+The actors are:
+identified actors Hiring Organization, Jobseeker and the Admin.
+Roles and responsibility for each actor are:
+Admin: Actor is responsible for verifying and submitting the registered profile into the system. 
+Employer: Actor will create the job posting with the specific requirements and organizations quickly focus on well-matched candidates. An employer can post multiple job requests for different roles.
+Jobseeker: Actor is the receiving the by registering into the system as the user and updated the criteria profile that they find themselves suitable for.
+
+
+ 
+
+
+
 
 
